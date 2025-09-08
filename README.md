@@ -1,5 +1,5 @@
-This repository hosts FreeBSD .pkg files compiled from:
+rtl-sdr-0.6.0_3.1.pkg compiled from this source:
 
-https://github.com/pfsense/FreeBSD-ports/tree/devel/
+https://github.com/pfsense/FreeBSD-ports/tree/devel/comms/rtl-sdr
 
-for the purpose of installation on a Netgate sg-1100 pfSense firewall.
+Created for installation on a Netgate sg-1100 pfSense firewall appliance.
